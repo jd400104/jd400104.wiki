@@ -30,3 +30,5 @@ chmod 764 /usr/src/crypto/external/bsd/openssl/lib/libcrypto/gen
 It is necessary to run the second command ```  ./build.sh  -j8 -O ~/obj  kernels ``` otherwise the system installed by boot from the iso will not have a kernel.
 
 The host is a NetBSD-current installed from [NetBSD-Current iso images](http://nycdn.netbsd.org/pub/NetBSD-daily/HEAD/latest/images/). 
+
+[neovim with lib](https://unixism.net/2020/07/installing-neovim-on-netbsd/)
