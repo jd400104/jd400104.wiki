@@ -18,4 +18,3 @@ git branch -M main
 git push -u origin main
 ```
 
-[NetBSD](https://www.theregister.com/AMP/2022/08/10/netbsd_93/)
