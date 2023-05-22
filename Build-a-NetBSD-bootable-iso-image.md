@@ -1,5 +1,5 @@
 
-To build an ISO Image with source, run the following commands:
+To build an ISO Image with source, run the following commands as `root` in `/usr/src`:
 
 ```
  ./build.sh  -j8 -O ~/obj  tools && \
@@ -11,7 +11,21 @@ To build an ISO Image with source, run the following commands:
   date
 ```
 
-There might be some errors like:
+Even it works for non-root users.
+
+```
+ ./build.sh  -U -u -j8 -O ~/obj  tools && \
+ ./build.sh  -U -u -j8 -O ~/obj  release && \
+ ./build.sh  -U -u -j8 -O ~/obj  kernels && \
+ ./build.sh  -U -u -j8 -O ~/obj  sets && \
+ ./build.sh  -U -u -j8 -O ~/obj  sourcesets && \
+ ./build.sh  -U -u -j8 -O ~/obj  iso-image-source && \
+  date
+```
+Which is based on [chapter 33](http://www.netbsd.org/docs/guide/en/chap-build.html)
+
+It works in [NetBSD 10 BETA](http://nycdn.netbsd.org/pub/NetBSD-daily/netbsd-10/latest/images/). But in [NetBSD-Current](http://nycdn.netbsd.org/pub/NetBSD-daily/HEAD/latest/images/),
+ there might be some errors like:
 ```
 --- includes-crypto/external ---
 /usr/src/crypto/external/bsd/openssl/lib/libcrypto/gen /usr/src/crypto/external/bsd/openssl/dist/include/openssl/asn1.h.in > asn1.h
@@ -29,6 +43,10 @@ chmod 764 /usr/src/crypto/external/bsd/openssl/lib/libcrypto/gen
 
 It is necessary to run the second command ```  ./build.sh  -j8 -O ~/obj  kernels ``` otherwise the system installed by boot from the iso will not have a kernel.
 
-The host is a NetBSD-current installed from [NetBSD-Current iso images](http://nycdn.netbsd.org/pub/NetBSD-daily/HEAD/latest/images/). 
+Another issue for NetBSD-current is that libssl.so.14 could not be found which is the similar issue like [this](https://mail-index.netbsd.org/pkgsrc-users/2020/02/21/msg030505.html). The current has got libssl.so15 yet the packages are still on libssl.so.14.
 
-[neovim with lib](https://unixism.net/2020/07/installing-neovim-on-netbsd/)
+
+A post on how to [install neovim](https://unixism.net/2020/07/installing-neovim-on-netbsd/) have a solution.
+
+
+[An interesting post about NetBSD in 2022](https://www.theregister.com/AMP/2022/08/10/netbsd_93/)
