@@ -1,0 +1,1 @@
+https://www.usenix.org/legacy/publications/library/proceedings/usenix2000/freenix/full_papers/hagino/hagino.pdf
