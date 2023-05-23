@@ -24,7 +24,7 @@ Even it works for non-root users.
 ```
 Which is based on [chapter 33](http://www.netbsd.org/docs/guide/en/chap-build.html)
 
-It works in [NetBSD 10 BETA](http://nycdn.netbsd.org/pub/NetBSD-daily/netbsd-10/latest/images/). But in [NetBSD-Current](http://nycdn.netbsd.org/pub/NetBSD-daily/HEAD/latest/images/),
+It works in vm installed from [NetBSD 10 BETA iso images](http://nycdn.netbsd.org/pub/NetBSD-daily/netbsd-10/latest/images/) which is probably based on [this commit](https://github.com/NetBSD/src/tree/b301223dc42c877e14b74390d73e37c9cc49e4c5). But in [NetBSD-Current](http://nycdn.netbsd.org/pub/NetBSD-daily/HEAD/latest/images/),
  there might be some errors like:
 ```
 --- includes-crypto/external ---
