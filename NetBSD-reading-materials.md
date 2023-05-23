@@ -4,3 +4,6 @@ https://doc.lagout.org/network/2006_freebsd_ipv6_stack.pdf
 
 
 https://cve.mitre.org/cgi-bin/cvekey.cgi?keyword=netbsd
+
+
+https://os.inf.tu-dresden.de/papers_ps/unzner-diplom.pdf
