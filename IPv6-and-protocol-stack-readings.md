@@ -7,3 +7,5 @@
 
 
 [A Split TCP/IP Stack Implementation for GNU/Linux](https://os.inf.tu-dresden.de/papers_ps/unzner-diplom.pdf)
+
+[Networking from the Bottom Up: IPv6](https://www.bsdcan.org/2010/schedule/attachments/145_ipv6.pdf)
