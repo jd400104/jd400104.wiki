@@ -9,3 +9,5 @@ http://www.watson.org/~robert/freebsd/reading/
 https://docs.huihoo.com/freebsd/freebsd_book/index.html
 
 https://www.mckusick.com/courses/2006.advdescrip.html
+
+https://freebsdfoundation.org/updating-freebsd-from-git/
